@@ -14,4 +14,4 @@ create table events (id uuid primary key default gen_random_uuid(), title text n
 create table gallery (id uuid primary key default gen_random_uuid(), path text not null, caption text, created_at timestamptz not null default now());
 
 insert into school_settings (id, school_name, motto, address, phone, email, academic_year)
-values (1, 'Vidyaloka Central School', 'දැනුම ජීවිතයේ ආලෝකය', 'No. 1, School Road, Colombo', '011-2345678', 'info@vidyaloka.lk', 2026);
+values (1, 'St Peter''s College', 'දැනුම ජීවිතයේ ආලෝකය', 'No. 1, School Road, Colombo', '011-2345678', 'info@vidyaloka.lk', 2026);

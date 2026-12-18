@@ -16,7 +16,7 @@ export default function Home() {
       </section>
 
       <section id="welcome" className="welcome">
-        <Photo file="campus.jpg" alt={`${school.name} campus`} />
+        <Photo file="campus.png" alt={`${school.name} campus`} />
         <div className="welcome-card">
           <h2>Welcome to {school.name}</h2>
           {school.welcome.map((p) => <p key={p}>{p}</p>)}

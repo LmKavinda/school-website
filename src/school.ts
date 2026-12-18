@@ -1,16 +1,16 @@
 // All fixed text for the public website. Edit here.
 export const school = {
   name: 'Palakudawa St. Peter College',
-  address: 'Main Street, Kuliyapitiya, Sri Lanka (North Western Province)',
-  phone: '+94 37 228 1355',
-  email: 'info.Palakudawa St. Petercollege@gmail.com',
+  address: 'St Peters Sinhala College, Palakudawa, Thalavila Church, Sri Lanka (North Western Province)',
+  phone: '+94 72 371 9372',
+  email: 'palakudawastpeters@gmail.com',
   welcome: [
     'Welcome to Palakudawa St. Peter College, a government educational institution committed to providing quality education and nurturing responsible, disciplined, and capable citizens of Sri Lanka.',
     'Our school focuses on academic excellence, moral values, and holistic development of every student.',
     'We invite students, parents, and the community to explore our school, learn about our achievements, and stay connected with our latest updates.',
   ],
   principal: {
-    name: 'R.M.C. Randeni',
+    name: 'W.K.C.W. Fernando',
     message: 'Education is not only about knowledge, but also about values and discipline. At Palakudawa St. Peter College, we guide our students to become confident and responsible individuals.',
   },
   motto: {
